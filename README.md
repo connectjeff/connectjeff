@@ -18,9 +18,9 @@ Research and curriculum materials focused on local Town Meeting issues, includin
 
 Barcode-assisted inventory for a physical video-game collection, with metadata review, cover-art matching, and play/ownership tracking.
 
-### [Camera Widget](https://github.com/connectjeff/camera-widget)
+### [Powerwall Agent](https://github.com/connectjeff/powerwall-agent)
 
-A macOS SwiftUI and WidgetKit camera dashboard for configurable Google Nest camera snapshots.
+A Codex plugin for monitoring Tesla Powerwall, solar, home energy, and grid activity, with supported energy-site controls.
 
 ## Focus areas
 
